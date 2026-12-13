@@ -2,6 +2,19 @@
 
 A short single-player stealth game for keyboard and mouse. Three missions take place in one riverside village. Your best grade and fastest time are saved separately for each mission and difficulty. A new attempt starts at the beginning of that mission.
 
+## Gameplay
+
+**The Moon Scroll** · Swing across the river and follow the rooftops to the pagoda.
+
+[![The ninja swings across the river toward the moonlit pagoda](docs/gameplay/moon-scroll.webp)](docs/gameplay/moon-scroll.jpg)
+
+| Signal Fires | The Last Ferry |
+| :---: | :---: |
+| [![Lighting the first two rooftop beacons](docs/gameplay/signal-fires.webp)](docs/gameplay/signal-fires.jpg) | [![Sprinting and jumping between rooftops on the way to the ferry](docs/gameplay/last-ferry.webp)](docs/gameplay/last-ferry.jpg) |
+| Light the beacons in sequence. | Clear the gaps without a rope. |
+
+*Select any clip to open a 1920 × 1080 screenshot.*
+
 ## Launch
 
 Import game/project.godot in Godot 4.5.1 and press F5 to play. No add-ons are required.
